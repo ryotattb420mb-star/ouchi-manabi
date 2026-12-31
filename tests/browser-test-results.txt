@@ -1,0 +1,5 @@
+未実施 / NOT VERIFIED
+Chromium の起動を試みたが /usr/bin/chromium の実体が存在せず起動できなかった。
+別の利用可能なブラウザからローカル HTTP サーバーへのアクセスも ERR_CONNECTION_REFUSED となった。
+したがって実ブラウザの端末内保存・Service Worker・画面レイアウト・Apple Pencil・バックアップ入出力は確認済みとはしない。
+tests/browser.test.cjs は実ブラウザ用に準備された未実行テストコード。
