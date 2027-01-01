@@ -20,3 +20,40 @@
 .graph-status-grid,.graph-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}.graph-status,.graph-metrics>div{display:flex;flex-direction:column;gap:6px;border:1px solid #dbe3ed;background:#f4f7fb;border-radius:12px;padding:14px}.graph-status.done{background:#eaf6ee;border-color:#bce1cd}.graph-status>span,.graph-metrics>div>span{font-size:14px;color:#496079}.graph-status strong,.graph-metrics strong{font-size:clamp(20px,3.2vw,30px);line-height:1.25;color:#213b58}.graph-metrics small{font-size:13px;color:#637891}.trend-legend{display:flex;gap:14px;font-size:14px;color:#344d68;flex-wrap:wrap}.trend-legend span{display:inline-flex;align-items:center;gap:6px}.trend-legend i{display:inline-block;width:14px;height:14px;border-radius:3px}.math-color{background:#3568b6}.kanji-color{background:#278366}.kana-color{background:#cb9535}.trend-scroll{max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;background:#fff;padding:5px 4px 7px;border:1px solid #e1e7ef;border-radius:10px}.trend-inner{display:flex;min-width:max(100%,calc(var(--days)*42px + 36px));align-items:stretch;gap:8px;padding:5px 4px}.trend-axis{flex:0 0 29px;display:flex;flex-direction:column;justify-content:space-between;font-size:11px;color:#6b7e92;text-align:right;height:185px;padding-bottom:0;line-height:1}.trend-area{flex:1;min-width:0}.trend-bars{display:grid;grid-template-columns:repeat(var(--days),minmax(36px,1fr));height:185px;border-bottom:1px solid #a6b4c5;background:repeating-linear-gradient(to top,#dfe6ef 0,#dfe6ef 1px,transparent 1px,transparent 25%)}.trend-day{height:100%;min-width:0;display:flex;align-items:flex-end;justify-content:center;gap:3px;padding:0 3px;position:relative;border-left:1px solid #f2f5f9}.trend-bar{width:min(43%,13px);height:var(--value);border-radius:3px 3px 0 0;min-height:0;display:block}.trend-bar.zero{height:3px}.trend-missing{width:min(43%,13px);height:0;display:block}.trend-labels{display:grid;grid-template-columns:repeat(var(--days),minmax(36px,1fr));font-size:10px;color:#61748b;padding-top:4px;text-align:center}.kana-charts .trend-bars{height:130px;background:repeating-linear-gradient(to top,#dfe6ef 0,#dfe6ef 1px,transparent 1px,transparent 50%)}.kana-charts .trend-axis{height:130px}.kana-charts .trend-bar{width:min(60%,20px)}.weak-track{height:10px;width:100%;min-width:64px;background:#e9eef5;border-radius:6px;overflow:hidden}.weak-track i{display:block;height:100%;background:#c77b43;border-radius:6px}.column-diagram-frame{will-change:opacity}
 @media(max-width:580px){.column-book-grid{grid-template-columns:1fr}.column-page{gap:12px}.column-diagram{padding:10px;min-height:180px}.diagram-panels{gap:8px}.diagram-stack{padding:8px}.graph-metrics,.graph-status-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.graph-status,.graph-metrics>div{padding:9px}.quiz-top .previous-answer{min-height:42px;padding:8px;font-size:14px}}
 @media(prefers-reduced-motion:reduce){.column-diagram-frame{animation:none}}
+
+/* Daily challenge — locally rendered diagrams, large targets, no external assets. */
+.challenge-home{border-top:4px solid #7288c6}
+.challenge-home .kana-stars{margin:0;justify-content:flex-start;font-size:1.8rem}
+.challenge-quiz .challenge-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;align-items:start;margin-top:16px}
+.challenge-quiz .challenge-layout.little{grid-template-columns:minmax(0,1fr);max-width:780px;margin-inline:auto}
+.challenge-prompt{font-size:clamp(1.5rem,3.2vw,2rem);line-height:1.55;overflow-wrap:anywhere}
+.challenge-sequence{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;padding:10px 0}
+.challenge-token{background:#f0f4fb;padding:10px 13px;border-radius:12px;font-size:clamp(1.45rem,3.5vw,2.2rem);font-weight:700;text-align:center;min-width:42px}
+.challenge-groups{display:grid;gap:10px}
+.challenge-groups>div{display:flex;flex-wrap:wrap;gap:8px;background:#f0f4fb;border-radius:14px;padding:12px;font-size:2rem;line-height:1.35}
+.challenge-arrows{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:0 0 8px}
+.challenge-arrows>span{font-size:2rem;font-weight:850;background:#edf2ff;border-radius:10px;padding:5px 14px}
+.challenge-grid{display:grid;grid-template-columns:repeat(var(--w),minmax(0,1fr));grid-template-rows:repeat(var(--h),minmax(0,1fr));width:min(100%,260px);aspect-ratio:var(--w)/var(--h);margin:0 auto;border:2px solid #506680;background:#ffffff}
+.challenge-grid>div{border:1px solid #506680;display:grid;place-items:center;font-size:clamp(1.15rem,3vw,1.7rem);min-width:0;line-height:1}
+.challenge-grid>div.filled{background:#8ab7e8}
+.challenge-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.challenge-options.little{grid-template-columns:repeat(auto-fit,minmax(108px,1fr))}
+.challenge-option{min-height:84px;border:2px solid #d1dce9;background:#f7f9fc;color:#20344b;font-weight:800;font-size:clamp(1.25rem,3vw,2.1rem);line-height:1.35;white-space:normal;overflow-wrap:anywhere;padding:10px;touch-action:manipulation}
+.challenge-option .challenge-grid{max-width:108px;pointer-events:none}
+.challenge-option.picked{border-color:#2c5bb7;background:#e0eaff;box-shadow:inset 0 0 0 2px #2c5bb7}
+.challenge-option.correct,.challenge-record-options .correct{border-color:#27865d;background:#d4f2df;opacity:1}
+.challenge-option:disabled{opacity:1;cursor:default}
+.challenge-feedback,.challenge-hint{background:#eef4ff;border-radius:12px;padding:14px;font-size:1.1rem;line-height:1.6}
+.challenge-feedback.good{background:#e5f7ed;color:#1f6246}
+.challenge-feedback p{margin:8px 0}
+.challenge-complete{text-align:center;max-width:650px;margin-inline:auto}
+.challenge-complete h1{font-size:clamp(1.65rem,4vw,2.4rem)}
+.challenge-record{border-top:1px solid #dce4ee;padding:14px 0;display:grid;gap:10px}
+.challenge-record-options{display:flex;gap:8px;flex-wrap:wrap}
+.challenge-record-options>div{padding:8px;min-width:64px;border:2px solid #d1dce9;border-radius:8px;text-align:center;font-size:1.2rem}
+.challenge-record-options .challenge-grid{width:75px}
+.challenge-quiz .memo-canvas{min-height:300px;height:clamp(300px,45vh,500px)}
+@media(max-width:780px){.challenge-quiz .challenge-layout{grid-template-columns:1fr}.challenge-quiz .challenge-controls{grid-row:2}.challenge-quiz .memo-canvas{height:340px}.challenge-option{min-height:76px}}
+.unit-item{display:flex;gap:12px;align-items:center;min-height:54px;padding:12px 14px;border-radius:12px;background:#f1f4f9;font-weight:700;cursor:pointer}
+.unit-item input{width:24px;height:24px;min-width:24px;accent-color:var(--blue);margin:0}
+.challenge-quiz [data-challenge-key="クリア"],.challenge-quiz [data-challenge-key="⌫"]{font-size:17px;color:var(--blue);background:#e9f0ff}
