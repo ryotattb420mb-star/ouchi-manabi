@@ -1,0 +1,23 @@
+KanjiVG — stroke path data and derived sampled coordinate tables
+Copyright (C) 2009–2026 Ulrich Apel and KanjiVG contributors.
+Project: https://kanjivg.tagaini.net/
+Repository: https://github.com/KanjiVG/kanjivg
+Version: r20260714, archive kanjivg-20260714-main.zip
+Source archive supplied by the user; 642 non-variant SVG files selected by Unicode codepoint.
+
+License: Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0).
+https://creativecommons.org/licenses/by-sa/3.0/
+Legal code: https://creativecommons.org/licenses/by-sa/3.0/legalcode
+
+Transformation: original stroke path d attributes were extracted in stroke order.
+Each curve was also sampled into 24 equally spaced points and normalized to the
+KanjiVG 109 × 109 coordinate system. Both paths and sampled points in
+kanji-strokes.js are distributed under CC BY-SA 3.0. The derived data file
+includes this attribution in its copyright header. An independent original
+application and learning examples use the data; no external communication is
+needed at runtime.
+
+School grade allocations: Ministry of Education, Culture, Sports, Science and
+Technology (Japan), elementary school curriculum (2017 notification),
+別表 学年別漢字配当表, printed pages 42–44.
+https://www.mext.go.jp/content/20230120-mxt_kyoiku02-100002604_01.pdf
